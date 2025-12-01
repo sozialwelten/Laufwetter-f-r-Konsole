@@ -1,6 +1,8 @@
-# Laufwetter
+# Laufwetter für Konsole
 
-**Morgenlauf-Wetter für Berlin-Friedrichshain** – kleines Python-Konsolen-Tool, das prüft, ob die Temperaturen morgens über 5 °C liegen und kein Regen vorhergesagt ist.  
+**Morgenlauf-Wetter für Berlin-Friedrichshain**
+
+kleines Python-Konsolen-Tool, das prüft, ob die Temperaturen der nächsten 5 Tage morgens über 5 °C liegen und kein Regen vorhergesagt ist.  
 
 ## Features
 - Zeigt 5-Tages-Vorhersage (5–8 Uhr morgens)  
@@ -12,7 +14,7 @@
 ## Installation
 1. Klonen oder herunterladen:  
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/sozialwelten/Laufwetter-fuer-Konsole
    ```
 2. In dein Projektverzeichnis wechseln und virtuelle Umgebung aktivieren:
    ```bash
